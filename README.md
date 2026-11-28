@@ -11,10 +11,11 @@ It covers 4 domains:
 | Security Best Practices | Hardening checklists, password/patching/backup guidance |
 | Incident Response | Step-by-step containment, eradication, recovery playbooks |
 
-## 🔗 Model & Demo
+## 🔗 Model
 
 - **Model (weights):** https://huggingface.co/FarrukhMunir1/CyberGuard-3B
-- **Live demo (Gradio Space):** https://huggingface.co/spaces/FarrukhMunir1/CyberGuard-Demo
+
+No hosted demo Space — run the model yourself with the notebooks below or `app/app.py` (local Gradio demo).
 
 ## 📓 Notebooks
 
@@ -56,7 +57,7 @@ Response extraction: `full.split("### Response:\n")[-1].strip()`
 ├── README.md
 ├── requirements.txt
 ├── MODEL_CARD.md
-├── app/app.py                  # Gradio demo (same as HF Space)
+├── app/app.py                  # Local Gradio demo
 ├── notebooks/
 │   ├── CyberGuard_Training.ipynb
 │   ├── CyberGuard_Inference.ipynb
@@ -69,7 +70,8 @@ Response extraction: `full.split("### Response:\n")[-1].strip()`
 1. Open any notebook in **Google Colab** and select a **T4 GPU** runtime.
 2. For training: run `CyberGuard_Training.ipynb` top to bottom.
 3. For inference: run `CyberGuard_Inference.ipynb` and chat with the model.
-4. To publish: run `CyberGuard_HF_Upload.ipynb` — it logs into Hugging Face in its **first cell** (`notebook_login()`), creates the model repo with `create_repo(exist_ok=True)`, and uploads everything.
+4. For a local web demo: `pip install gradio` then `python app/app.py` (no paid Space needed).
+5. To publish: run `CyberGuard_HF_Upload.ipynb` — it logs into Hugging Face in its **first cell** (`notebook_login()`), creates the model repo with `create_repo(exist_ok=True)`, and uploads everything.
 
 ## 📄 License
 

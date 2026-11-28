@@ -3,8 +3,9 @@
 Cybersecurity assistant fine-tuned from **Qwen2.5-3B-Instruct** with **QLoRA (unsloth)** on a free Google Colab T4. Built for the **IronLLMs** project by **Farrukh Munir**.
 
 - **HF Model repo:** https://huggingface.co/FarrukhMunir1/CyberGuard-3B
-- **HF Demo Space:** https://huggingface.co/spaces/FarrukhMunir1/CyberGuard-Demo
 - **GitHub repo:** https://github.com/Farrukh-Munir1/IronLLM-CyberGuard-3B
+
+No hosted demo Space (Hugging Face Spaces free tier is no longer available). Run the model locally with `notebooks/CyberGuard_Inference.ipynb` or `app/app.py`.
 
 ## Intended use
 
@@ -42,7 +43,7 @@ pad_token_id   = tokenizer.eos_token_id
 ## Hardware notes
 
 - Merged 16-bit weights (`load_in_4bit=False`) run fp16 on a T4.
-- The Gradio Space runs fp16 with `low_cpu_mem_usage=True` (bitsandbytes is not available on CPU).
+- `app/app.py` can also run on CPU with `torch_dtype=torch.float16` and `low_cpu_mem_usage=True` (bitsandbytes is not available on CPU).
 - `bos_token_id: None` warning from unsloth is harmless.
 
 ## Limitations
