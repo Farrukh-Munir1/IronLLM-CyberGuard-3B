@@ -1,0 +1,12 @@
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+# Core
+transformers>=4.46
+datasets>=3.0
+accelerate>=1.0
+peft>=0.13
+trl>=0.12
+bitsandbytes>=0.44
+torch>=2.4
+# Inference / demo
+gradio>=4.44
+huggingface_hub>=0.26
