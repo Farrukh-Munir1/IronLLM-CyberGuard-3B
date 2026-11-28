@@ -19,11 +19,11 @@ No hosted demo Space — run the model yourself with the notebooks below or `app
 
 ## 📓 Notebooks
 
-| Notebook | Purpose |
-|---|---|
-| `notebooks/CyberGuard_Training.ipynb` | QLoRA training on Colab T4 (unsloth, 4-bit Qwen2.5-3B-Instruct) |
-| `notebooks/CyberGuard_Inference.ipynb` | Load merged 16-bit model and run chat inference on T4 |
-| `notebooks/CyberGuard_HF_Upload.ipynb` | Self-contained: HF `notebook_login()` in cell 1, then create repo + upload model & model card |
+| Notebook | Purpose | Open in Colab |
+|---|---|---|
+| `notebooks/CyberGuard_Training.ipynb` | QLoRA training on Colab T4 (unsloth, 4-bit Qwen2.5-3B-Instruct) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Farrukh-Munir1/IronLLM-CyberGuard-3B/blob/main/notebooks/CyberGuard_Training.ipynb) |
+| `notebooks/CyberGuard_Inference.ipynb` | Load merged 16-bit model and run chat inference on T4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Farrukh-Munir1/IronLLM-CyberGuard-3B/blob/main/notebooks/CyberGuard_Inference.ipynb) |
+| `notebooks/CyberGuard_HF_Upload.ipynb` | Self-contained: HF `notebook_login()` in cell 1, then create repo + upload model & model card | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Farrukh-Munir1/IronLLM-CyberGuard-3B/blob/main/notebooks/CyberGuard_HF_Upload.ipynb) |
 
 Each notebook embeds the same `SYSTEM_PROMPT` (single source of truth) with the IronLLMs project identity.
 
@@ -67,7 +67,7 @@ Response extraction: `full.split("### Response:\n")[-1].strip()`
 
 ## 🚀 Quick start
 
-1. Open any notebook in **Google Colab** and select a **T4 GPU** runtime.
+1. Click any **Open in Colab** button above (select a **T4 GPU** runtime for training and inference).
 2. For training: run `CyberGuard_Training.ipynb` top to bottom.
 3. For inference: run `CyberGuard_Inference.ipynb` and chat with the model.
 4. For a local web demo: `pip install gradio` then `python app/app.py` (no paid Space needed).
